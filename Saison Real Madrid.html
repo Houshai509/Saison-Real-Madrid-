@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FC Barcelone vs Real Madrid - Saison 2025-2026</title>
+<style>
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #0f1724;
+  color: #e6eef8;
+  margin:0; padding:0;
+}
+header {
+  background: linear-gradient(90deg, #e63946, #457b9d);
+  text-align: center;
+  padding: 25px;
+  color:#f1faee;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+header h1 {
+  margin:0;
+  font-size:2rem;
+}
+header p {
+  margin-top:5px;
+  font-size:1rem;
+  font-weight:600;
+}
+
+.wrap {
+  max-width: 1000px;
+  margin: 25px auto;
+  padding: 0 15px;
+}
+
+.card {
+  background: linear-gradient(145deg, #1e293b, #0b1220);
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.7);
+}
+
+h2 {
+  color: #f5c518;
+  margin-bottom:10px;
+}
+
+button {
+  padding: 10px 15px;
+  border:none;
+  border-radius: 12px;
+  cursor:pointer;
+  margin-right:5px;
+  font-weight:600;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+button.primary {
+  background: #f5c518;
+  color:#0b1220;
+}
+button.secondary {
+  background:transparent;
+  color:#f5c518;
+  border:2px solid #f5c518;
+}
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(245,197,24,0.5);
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 10px;
+  border-radius: 12px;
+  border:1px solid #555;
+  margin-bottom:15px;
+  background: #0b1220;
+  color: #e6eef8;
+  font-size:1rem;
+}
+
+.news-item {
+  margin-bottom:12px;
+  transition: background 0.3s ease;
+}
+details {
+  background:#111;
+  padding:12px;
+  border-radius:8px;
+  margin-bottom:6px;
+  cursor:pointer;
+}
+details:hover {
+  background: #1e293b;
+}
+details summary {
+  font-weight:bold;
+  position:relative;
+}
+details summary::after {
+  content:'▼';
+  position:absolute;
+  right:10px;
+  font-size:0.85rem;
+  transition: transform 0.3s;
+}
+details[open] summary::after {
+  transform: rotate(180deg);
+}
+
+ul { padding-left:20px; }
+
+.note { 
+  font-size:0.85rem; 
+  color:#98a0b3; 
+  margin-top:10px; 
+  text-align:center;
+}
+.icon {
+  margin-right:8px;
+  color:#f5c518;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>FC Barcelone vs Real Madrid - Saison 2025-2026</h1>
+  <p>Avant le Clasico (octobre 2025)</p>
+</header>
+
+<div class="wrap">
+
+  <!-- Barça -->
+  <div class="card">
+    <h2><span class="icon">🔵</span>FC Barcelone - Contexte</h2>
+    <p>À l'approche du Clasico, le Barça fait face à plusieurs absences importantes. Cependant, le retour de jeunes talents apporte suspense et espoir.</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="icon">❌</span>Joueurs absents - Barça</h2>
+    <ul>
+      <li><strong>Robert Lewandowski :</strong> blessure musculaire à la cuisse gauche.</li>
+      <li><strong>Gavi :</strong> blessure au genou.</li>
+      <li><strong>Marc-André ter Stegen :</strong> en rééducation après opération du dos.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2><span class="icon">✅</span>Retours prometteurs - Barça</h2>
+    <ul>
+      <li><strong>Lamine Yamal :</strong> de retour à l'entraînement, pourrait jouer contre Girona.</li>
+      <li><strong>Fermín López :</strong> récupéré de sa blessure, disponible pour le match prochain.</li>
+      <li><strong>Raphinha :</strong> progresse dans sa rééducation.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2><span class="icon">📰</span>Actualités et blessures - Barça</h2>
+    <input type="text" id="search" placeholder="Rechercher..." oninput="filterNews()">
+
+    <details class="news-item">
+      <summary>Lamine Yamal en préparation pour Girona</summary>
+      <p>Le jeune prodige progresse dans son retour après blessure au pubis.</p>
+    </details>
+
+    <details class="news-item">
+      <summary>Raphinha progresse pour le Clasico</summary>
+      <p>L'ailier brésilien suit une rééducation efficace et pourrait être opérationnel contre le Real Madrid.</p>
+    </details>
+
+    <button class="primary" onclick="toggleDetails('open')">Tout développer</button>
+    <button class="secondary" onclick="toggleDetails('close')">Réduire</button>
+  </div>
+
+  <!-- Real Madrid -->
+  <div class="card">
+    <h2><span class="icon">⚪</span>Real Madrid - Contexte</h2>
+    <p>Le Real Madrid continue de dominer en Liga et en Ligue des Champions avec des performances solides. Mbappé et Arda Güler sont les joueurs clés, mais l’équipe doit gérer un calendrier chargé.</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="icon">❌</span>Joueurs absents - Real Madrid</h2>
+    <ul>
+      <li><strong>Trent Alexander-Arnold :</strong> en rééducation après une blessure à la cuisse.</li>
+      <!-- Ajoute d'autres blessures si nécessaire -->
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2><span class="icon">✅</span>Performances clés - Real Madrid</h2>
+    <ul>
+      <li><strong>Mbappé :</strong> meilleur buteur jusqu’ici.</li>
+      <li><strong>Arda Güler :</strong> meilleur passeur.</li>
+      <li>Possession moyenne : 60,6%</li>
+      <li>Cartons jaunes : 57, Cartons rouges : 4</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2><span class="icon">📊</span>Stratégie et préparation</h2>
+    <p>Les deux équipes ajustent leur stratégie pour le Clasico. Les jeunes talents du Barça et la solidité du Real Madrid seront déterminants pour le résultat.</p>
+  </div>
+
+  <div class="card note">
+    Sources publiques : Foot Mercato, beIN SPORTS, Barca Actu, ManagingMadrid
+  </div>
+
+</div>
+
+<script>
+function filterNews() {
+  let input = document.getElementById('search').value.toLowerCase();
+  document.querySelectorAll('.news-item').forEach(item=>{
+    let text = item.textContent.toLowerCase();
+    item.style.display = text.includes(input) ? '' : 'none';
+  });
+}
+function toggleDetails(action){
+  document.querySelectorAll('details').forEach(d=>{
+    d.open = action=='open';
+  });
+}
+</script>
+
+</body>
+</html>
